@@ -1,0 +1,10 @@
+{
+    "initial_working_directory": "~",
+    "editor_theme": "Pastel On Dark",
+    "posix_terminal_shell": "bash",
+    "jobs_tab_visibility": "shown",
+    "num_spaces_for_tab": 4,
+    "insert_native_pipe_operator": true,
+    "editor_keybindings": "vim",
+    "source_with_echo": true
+}

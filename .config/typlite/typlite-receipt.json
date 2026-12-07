@@ -1,0 +1,1 @@
+{"binaries":["typlite"],"binary_aliases":{},"cdylibs":[],"cstaticlibs":[],"install_layout":"flat","install_prefix":"/Users/sbanerj/.local/bin","modify_path":true,"provider":{"source":"cargo-dist","version":"0.32.0-tinymist.5"},"source":{"app_name":"typlite","name":"tinymist","owner":"Myriad-Dreamin","release_type":"github"},"version":"0.15.14-rc1"}

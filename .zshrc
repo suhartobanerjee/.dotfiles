@@ -72,6 +72,18 @@ local_max_copy ()
     rsync -avPe ssh $1 $LOGIN_MDC@max-login1.mdc-berlin.net:$2
 }
 
+mount_cold_storage ()
+{
+    sudo mkdir -p /Volumes/Suh_cold_storage
+    sudo ntfs-3g $1 /Volumes/Suh_cold_storage -olocal -oallow_other -o auto_xattr -o volname=Suh_cold_storage
+}
+
+unmount_cold_storage ()
+{
+    diskutil unmountDisk $1
+    diskutil eject $1
+}
+
 # login to ssh "jail" outside MDC. Then run 1. or 2. above to log into the cluster 
 alias jail="eval '$(ssh-agent -s)' ; ssh-add ; ssh -A -t -l ${LOGIN_MDC} ssh1.mdc-berlin.de"
 
@@ -104,6 +116,7 @@ export EDITOR="nvim"
 # Adding QT headers
 export PATH="/opt/homebrew/lib/QtWidgets.framework/Headers/:$PATH"
 export PATH="/opt/youtube-dlp/:$PATH"
+export PATH="/Users/sbanerj/.cargo/bin:$PATH"
 
 autoload -U colors && colors
 PS1="%{$fg[cyan]%}%n%{$reset_color%}@%{$fg[magenta]%}%m %{$fg[green]%}%(5~|%-1~/.../%3~|%4~) %{$reset_color%}% $ % "
@@ -122,3 +135,5 @@ else
 fi
 unset __conda_setup
 # <<< conda initialize <<<
+
+. "$HOME/.local/bin/env"
