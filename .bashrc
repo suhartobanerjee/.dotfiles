@@ -146,10 +146,7 @@ recycle_items() {
 # export PATH="/fast/groups/ag_sanders/work/tools/cellranger-7.1.0:$PATH"
 export PATH="${g_tools}/sra-toolkit/sratoolkit.3.0.1-centos_linux64/bin:$PATH"
 export PATH="${g_tools}/CrushTunnel:$PATH"
-export PATH="/data/cephfs-1/work/groups/sanders/users/sbanerj_m/nvim-linux-x86_64/bin:$PATH"
-export PATH="/data/cephfs-1/work/groups/sanders/users/sbanerj_m/ripgrep-14.1.1-x86_64-unknown-linux-musl:$PATH"
-export PATH="/data/cephfs-1/home/users/sbanerj_m/work/fd-v10.2.0-x86_64-unknown-linux-gnu:$PATH"
-export PATH="/data/cephfs-1/work/groups/sanders/users/sbanerj_m/bat-v0.26.1-x86_64-unknown-linux-gnu:$PATH"
+export PATH="/data/cephfs-1/work/groups/sanders/users/sbanerj_m/bin:$PATH"
 
 
 # export environmental variables
