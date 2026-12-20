@@ -27,5 +27,8 @@ config.window_padding = {
 -- setting font
 config.font = wezterm.font 'NotoMono Nerd Font Mono'
 
+-- disabling the bell
+config.audible_bell = "Disabled"
+
 -- Finally, return the configuration to wezterm:
 return config
